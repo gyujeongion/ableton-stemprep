@@ -1,5 +1,7 @@
 # ableton-stemprep
 
+> **Moved to [alskit](https://github.com/gyujeongion/alskit).** This tool is now `alskit stem-export`, together with stems-to-set, mix prep and vocal tools, as one CLI and Claude Code plugin. This repository is archived.
+
 Prepare Ableton Live sets for stem export: flatten groups without losing their gain or effects, keep vocals raw, and set the export range. It writes a **new** `.als`; your set is never touched.
 
 ```text
